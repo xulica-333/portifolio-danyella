@@ -1,0 +1,25 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Cherry+Bomb+One&display=swap');
+
+:root
+{
+ --cor-principal: #e460a6;
+ --cor-secundaria: #4adc6c;
+ --cor-destaque: #ef6a6a;
+}
+body
+{
+    font-family: "Cherry Bomb One", system-ui;
+}
+h1, h2, h5
+{
+color: var(--cor-principal);
+font-weight: 700;
+}
+footer a
+{
+    color: var(--cor-principal)
+}
+footer a:hover
+{
+    color: var(--cor-secundaria)
+}
